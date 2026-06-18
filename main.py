@@ -11,7 +11,7 @@ DARK_RED = "#8C2C2C"       # Headings / strong text
 TEXT_COLOR = "#333333"     # Readable dark gray
 BUTTON_COLOR = "#E47A7A"   # Soft red for buttons
 ENTRY_BG = "#FAF4F4"       # Light pinkish-white
-HIGHLIGHT = "#F2C3C3"      # Soft highlight
+HIGHLIGHT = "#F2C3C3"      # Soft highlights
 
 # ---------------------------- FONTS ------------------------------- #
 FONT_HEADING = ("Inter", 24, "bold")
